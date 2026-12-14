@@ -77,6 +77,10 @@ Quantos breeds até a qualidade que você quer e quanto vai custar. Digite a qua
 - **Cotação do jogo**: ao escolher 2 pais no Centro de Breeding do jogo, o app lê a cotação que o jogo mostra (fee, stones, feromônios, teto e chances de Δ) e usa no cálculo. Ele só lê: nunca cria ovo nem pede nada sozinho.
 - **Resultado**: uma frase com o normal (breeds, total e tempo chocando), a tabela **Com sorte** (10% melhores), **Normal** e **Com azar** (10% piores) com breeds (= parceiros gastos), fee, stones, feromônios e total, o pior caso possível e o **passo a passo** de uma rodada normal (de quanto pra quanto e a qualidade mínima do parceiro em cada breed). Tempo: 3.000 derrotas por ovo, um de cada vez (o filho é o pai do próximo), pelo kills/h da conta.
 
+## 🗡 AesirTale
+
+O AesirTale é um jogo do Windows, então não roda dentro do IdleGrid como os outros. O botão **Aesir**, ao lado das abas dos jogos, cuida das janelas dele: **Ocultar** tira o cliente da barra de tarefas e do Alt+Tab com o jogo rodando, **Mostrar** traz de volta. **Abrir jogo** abre pelo AesirBootstrap (é ele que atualiza o jogo). Com **Esconder junto quando o IdleGrid for pra bandeja** ligado, os clientes somem e voltam junto com o app. Fechar o IdleGrid mostra todos de novo, e o menu da bandeja tem **Mostrar clientes do Aesir**.
+
 ## Proteções
 
 - **🛡 Venda protegida**: pede confirmação antes de vender shiny, qualidade Lendária ou acima e itens raros. Na engrenagem do Painel dá pra travar seus próprios itens (**🔒 Cadeado de venda**)
