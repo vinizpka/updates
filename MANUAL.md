@@ -79,7 +79,7 @@ Quantos breeds até a qualidade que você quer e quanto vai custar. Digite a qua
 
 ## 🗡 AesirTale
 
-O AesirTale é um jogo do Windows, então não roda dentro do IdleGrid como os outros. O botão **Aesir**, ao lado das abas dos jogos, cuida das janelas dele: **Ocultar** tira o cliente da barra de tarefas e do Alt+Tab com o jogo rodando, **Mostrar** traz de volta. **Abrir jogo** abre pelo AesirBootstrap (é ele que atualiza o jogo). Com **Esconder junto quando o IdleGrid for pra bandeja** ligado, os clientes somem e voltam junto com o app. Fechar o IdleGrid mostra todos de novo, e o menu da bandeja tem **Mostrar clientes do Aesir**.
+O AesirTale é um jogo do Windows, então roda na janela dele, fora do IdleGrid. A aba **Aesir**, junto das abas dos jogos, abre a página dele: **▶ Abrir jogo** abre pelo AesirBootstrap (é ele que atualiza o jogo), e cada cliente aberto aparece num card com **Ocultar** (sai da barra de tarefas e do Alt+Tab com o jogo rodando), **Mostrar** e **Ir pro jogo**. Dá pra dar nome a cada cliente. Com **Esconder os clientes junto com o IdleGrid** ligado, eles somem e voltam junto com o app na bandeja. Fechar o IdleGrid mostra todos de novo, e o menu da bandeja tem **Mostrar clientes do Aesir**.
 
 ## Proteções
 
