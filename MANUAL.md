@@ -81,6 +81,8 @@ Quantos breeds até a qualidade que você quer e quanto vai custar. Digite a qua
 
 O AesirTale é um jogo do Windows, então roda na janela dele, fora do IdleGrid. A aba **Aesir**, junto das abas dos jogos, abre a página dele: **▶ Abrir jogo** abre pelo AesirBootstrap (é ele que atualiza o jogo), e cada cliente aberto aparece num card com **Ocultar** (sai da barra de tarefas e do Alt+Tab com o jogo rodando), **Mostrar** e **Ir pro jogo**. Dá pra dar nome a cada cliente. Com **Esconder os clientes junto com o IdleGrid** ligado, eles somem e voltam junto com o app na bandeja. Fechar o IdleGrid mostra todos de novo, e o menu da bandeja tem **Mostrar clientes do Aesir**.
 
+**Pegar Sheltoms.** O Coletor do bot do jogo não pega várias Sheltoms. Ligue **Pegar Sheltoms** no card do cliente: quando o nome de uma Sheltom aparece no chão, o IdleGrid aperta B (para o bot), clica no item até pegar, pega todas da tela e aperta B de novo. Antes, ensine os nomes: ligue os nomes dos itens no jogo (tecla A), escolha o cliente, tire o print e clique no nome da Sheltom. No **Filtro de itens** do jogo, desmarque tudo e deixe **Mostrar Sheltons independente do Filtro**, pra só as Sheltoms terem nome. O cliente precisa estar visível (pode ficar atrás de outras janelas) e o mini-painel do bot aberto, pra ele conferir se o bot parou.
+
 ## Proteções
 
 - **🛡 Venda protegida**: pede confirmação antes de vender shiny, qualidade Lendária ou acima e itens raros. Na engrenagem do Painel dá pra travar seus próprios itens (**🔒 Cadeado de venda**)
