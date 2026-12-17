@@ -83,6 +83,8 @@ O AesirTale é um jogo do Windows, então roda na janela dele, fora do IdleGrid.
 
 **Pegar Sheltoms.** O Coletor do bot do jogo não pega várias Sheltoms. Ligue **Pegar Sheltoms** no card do cliente: quando o nome de uma Sheltom aparece no chão, o IdleGrid aperta B (para o bot), clica no item até pegar, pega todas da tela e aperta B de novo. Antes, ensine os nomes: ligue os nomes dos itens no jogo (tecla A), escolha o cliente, tire o print e clique no nome da Sheltom. No **Filtro de itens** do jogo, desmarque tudo e deixe **Mostrar Sheltons independente do Filtro**, pra só as Sheltoms terem nome. O cliente precisa estar visível (pode ficar atrás de outras janelas) e o mini-painel do bot aberto: sem ver o botão do bot ele não faz nada. Quem liga o bot e a rotação é você; o IdleGrid só para o bot pra pegar e religa depois.
 
+**Montar a loja.** Com a loja pessoal aberta no jogo, **Montar loja** no card do cliente faz o que você faz item por item: botão direito no item do inventário, preço, **Definir preço**. Na primeira vez cada item entra na tabela **Montar a Lojinha** como **Não vender**. Escolha **Preço que o jogo preencher** (o Salvar preço do jogo; vazio, ele pula) ou **Meu preço** (o IdleGrid apaga e digita o seu valor em gold e/ou coins) e clique em Montar de novo. O preço fica guardado pelo nome do item. Ele só pega do inventário, então deixe ali só o que vai vender. Enquanto monta, o jogo fica na frente: não mexa o mouse em cima dele. Trocar de janela, fechar a loja ou o inventário para a montagem.
+
 ## Proteções
 
 - **🛡 Venda protegida**: pede confirmação antes de vender shiny, qualidade Lendária ou acima e itens raros. Na engrenagem do Painel dá pra travar seus próprios itens (**🔒 Cadeado de venda**)
